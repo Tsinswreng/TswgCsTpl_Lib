@@ -1,10 +1,16 @@
 <Project>
 	<PropertyGroup>
-		<TargetFramework>net10.0</TargetFramework>
+		<TargetFramework>net11.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 		<PublishAot>true</PublishAot>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+	</PropertyGroup>
+	<PropertyGroup>
+		<!-- 本地庫根目錄（工作區根下的 TswgLib\），供測試工程引用尚未發佈的庫。
+			 本檔位於 proj\，故 ../../../ 由 proj\ 上溯三層到工作區根，再進 TswgLib\。
+			 用 NormalizeDirectory 是為了不管 MSBuild 按哪個目錄解析，都得到同一條絕對路徑。 -->
+		<TswgLibsDir>$([MSBuild]::NormalizeDirectory('$(MSBuildThisFileDirectory)../../../TswgLib'))</TswgLibsDir>
 	</PropertyGroup>
 	<ItemGroup>
 		<PackageReference Include="Tsinswreng.CsCore" Version="0.0.1-alpha" />
