@@ -1,11 +1,11 @@
 使用此模板
 
-複製整個 Cs/ 目錄
+複製整個 `TswgCsTpl/` 目錄
 ```sh
-dotnet script Init.csx <NewProjectName>
+dotnet run Init.cs <NewProjectName>
 ```
 
-Init.csx 會一次完成：
+Init.cs 會一次完成：
 
 - 把 TswgCsTpl 換成 <NewProjectName>（命名空間與專案名，含目錄/檔案/sln）
 - 刪除模板自帶的 .git
