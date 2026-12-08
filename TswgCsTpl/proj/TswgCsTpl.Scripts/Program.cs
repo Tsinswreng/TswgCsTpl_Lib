@@ -56,8 +56,7 @@ internal static partial class Program{
 
 	/// 列出可由 dotnet run -- <entry> 呼叫的腳本名稱。
 	private static void PrintUsage(){
-		Console.Error.WriteLine("Usage: dotnet run --project proj/TswgCsTpl.Scripts -- <entry>");
-		Console.Error.WriteLine("Entries: Test, TestAotWin");
+		
 	}
 
 	/// 讓編譯器提供腳本源文件路徑，故腳本不依賴啟動時的當前目錄。

@@ -32,7 +32,7 @@ dotnet run --project proj/TswgCsTpl.Scripts/TswgCsTpl.Scripts.csproj -- TestAotW
 
 在 Scripts 專案內新增命令時：
 
-- 新增 `Xxx.cs`（partial class + `partial Task Main(ISCtx Ctx, CT Ct)` 聲明）與 `Xxx.Impl.cs`（實現）
+- 新增 `Xxx.cs`（一命令一檔，宣告與實現不分離）
 - 在 `Program.cs` 的 switch 與 PrintUsage 中加入分派
 
 
